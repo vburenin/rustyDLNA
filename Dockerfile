@@ -2,7 +2,7 @@
 # (see docker-compose.yaml). This file must not request host network —
 # docker-compose.test.yaml stays on a bridge with no published 8200/1900.
 
-FROM rust:1.98.1-trixie@sha256:462a9af3c54fb4718850d3c602fc0e54452c20b1c12a4e4080fdb001d4b9acbf AS build
+FROM rust:1.100.0-trixie@sha256:e84068000361bf3d4a5ba2b7647f62893528b1eb9f847d7a23b493f5ce8ea254 AS build
 
 # The minimal Ubuntu image has no CA bundle yet. Bootstrap verified HTTPS
 # from the digest-pinned toolchain image; Ubuntu's ca-certificates package
